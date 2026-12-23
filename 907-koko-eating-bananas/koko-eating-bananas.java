@@ -6,19 +6,17 @@ class Solution {
         int end = 0;
         int ans = 0;
 
-        // Find maximum pile
         for (int i = 0; i < piles.length; i++) {
             end = Math.max(end, piles[i]);
         }
 
-        // Binary Search
         while (start <= end) {
 
             int mid = start + (end - start) / 2;
 
             long total_time = 0;
 
-            // Calculate total hours
+       
             for (int i = 0; i < piles.length; i++) {
 
                 total_time += piles[i] / mid;
